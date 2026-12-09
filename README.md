@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./images/roguedeck-core.jpg" width="100%" alt="RogueDeck Core: a card rule taken apart into When, If, Who, How much and What">
-</p>
+
 
 <h2 align="center">Paranoidgrinch</h2>
 
@@ -13,6 +11,10 @@
 <p align="center"><a href="https://moonvineforge.com">moonvineforge.com</a> · <a href="https://moonvine-forge.itch.io/bnb-alpha">Bureaucrats &amp; Broomsticks on itch.io</a></p>
 
 <p align="center"><a href="https://committers.top/germany"><img src="https://user-badge.committers.top/germany/Paranoidgrinch.svg" height="20" alt="committers.top ranking Germany"></a></p>
+
+<p align="center">
+  <img src="./images/roguedeck-core.jpg" width="100%" alt="RogueDeck Core: a card rule taken apart into When, If, Who, How much and What">
+</p>
 
 ## Games
 
