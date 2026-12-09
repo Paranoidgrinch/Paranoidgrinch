@@ -33,7 +33,7 @@ no longer follows the current engine.
 ### Bureaucrats & Broomsticks
 
 <p align="center">
-  <img src="./images/bnb-banner.png" width="100%" alt="Bureaucrats &amp; Broomsticks: the title on yellowed paper beside the card back">
+  <img src="./images/bnb-banner.webp" width="100%" alt="Bureaucrats &amp; Broomsticks: the title on yellowed paper beside the card back">
 </p>
 
 A satirical fantasy roguelike deckbuilder in which magic has been taken over by administration, and you are
@@ -42,7 +42,7 @@ Endless Archives, the Green Docket and the Licensing Labyrinth up to the Divine 
 time. Enemies show what they are about to do, elites guard the way, and gods wait at the end of it.
 
 <p align="center">
-  <img src="./images/bnb-applicants.jpg" width="100%" alt="The five playable characters with one card each: Insubordination, Quick as Lightning, Horseshoe over the Door, Final Demand and Black Sky">
+  <img src="./images/bnb-applicants.webp" width="100%" alt="The five playable characters with one card each: Insubordination, Quick as Lightning, Horseshoe over the Door, Final Demand and Black Sky">
 </p>
 
 <table>
