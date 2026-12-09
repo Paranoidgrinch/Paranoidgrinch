@@ -12,9 +12,7 @@
 
 <p align="center"><a href="https://committers.top/germany"><img src="https://user-badge.committers.top/germany/Paranoidgrinch.svg" height="20" alt="committers.top ranking Germany"></a></p>
 
-<p align="center">
-  <img src="./images/roguedeck-core.jpg" width="100%" alt="RogueDeck Core: a card rule taken apart into When, If, Who, How much and What">
-</p>
+
 
 ## Games
 
