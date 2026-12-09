@@ -1,19 +1,16 @@
-<table align="center" width="100%">
-  <tr>
-    <td align="center" valign="middle" width="22%">
-      <img src="./bnb_card_left.gif" width="100%" alt="Animated Bureaucrats &amp; Broomsticks card back">
-    </td>
-    <td align="center" valign="middle" width="56%">
-      <h2>Paranoidgrinch</h2>
-      <p>Game systems and scientific software.</p>
-      <p>I write a deterministic engine for roguelike deckbuilders, and the software that runs and models a laser-assisted accelerator mass spectrometry experiment at CologneAMS.</p>
-      <p><a href="https://moonvineforge.com">Moonvine Forge Studios</a> · <a href="https://studio.moonvineforge.com">RogueDeck Studio</a></p>
-    </td>
-    <td align="center" valign="middle" width="22%">
-      <img src="./bnb_card_right.gif" width="100%" alt="Animated Bureaucrats &amp; Broomsticks card back">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./images/roguedeck-core.jpg" width="100%" alt="RogueDeck Core: a card rule taken apart into When, If, Who, How much and What">
+</p>
+
+<h2 align="center">Paranoidgrinch</h2>
+
+<p align="center">
+  Game systems and scientific software. I write RogueDeck Core, a deterministic engine for roguelike deckbuilders,
+  and Bureaucrats &amp; Broomsticks, the game built on it. At CologneAMS I write the software that runs and models a
+  laser-assisted accelerator mass spectrometry experiment.
+</p>
+
+<p align="center"><a href="https://moonvineforge.com">moonvineforge.com</a> · <a href="https://moonvine-forge.itch.io/bnb-alpha">Bureaucrats &amp; Broomsticks on itch.io</a></p>
 
 <p align="center"><a href="https://committers.top/germany"><img src="https://user-badge.committers.top/germany/Paranoidgrinch.svg" height="20" alt="committers.top ranking Germany"></a></p>
 
@@ -21,24 +18,53 @@
 
 ### [RogueDeck Core](https://github.com/Paranoidgrinch/RogueDeck-Core)
 
-A deterministic C#/.NET engine for roguelike deckbuilders, independent of any game UI. Mechanics are
-composed from effect programs and typed events instead of card-specific special cases. The same seed and the
-same decisions always produce the same run, so runs can be snapshotted, hashed, replayed and tested.
+A deterministic C#/.NET engine for roguelike deckbuilders, independent of any game UI. Every mechanic is put
+together from the same five questions (when, if, who, how much, what), so a new effect never needs a change to
+the central resolver. The same seed and the same decisions always produce the same run, so runs can be
+snapshotted, hashed, replayed and tested.
 
 - Combat: effects, triggers, targeting, statuses, resources, modifier and interceptor pipelines
 - Runs: characters, decks, relics, encounters, events, shops, generated multi-act maps, meta progression
 - Tooling: scenario DSL, a bot that plays and replays whole runs, about 2,700 tests in CI
 
-### [RogueDeck Studio](https://studio.moonvineforge.com)
-
-A browser editor for building a roguelike deckbuilder without writing code. Cards, characters, enemies,
-encounters, relics, events, shops and maps are authored in the browser, played on the real engine, and
-exported as a versioned JSON blueprint that a RogueDeck host can run.
+[RogueDeck Studio](https://studio.moonvineforge.com), an early browser editor for the engine, is still online but
+no longer follows the current engine.
 
 ### Bureaucrats & Broomsticks
 
-A satirical fantasy roguelike deckbuilder in five acts, built on RogueDeck. The game is split across four
-repositories:
+<p align="center">
+  <img src="./images/bnb-banner.png" width="100%" alt="Bureaucrats &amp; Broomsticks: the title on yellowed paper beside the card back">
+</p>
+
+A satirical fantasy roguelike deckbuilder in which magic has been taken over by administration, and you are
+applying for it anyway. A run leads through five acts, from the queues of the Old City Offices through the
+Endless Archives, the Green Docket and the Licensing Labyrinth up to the Divine Ledger, on maps drawn anew each
+time. Enemies show what they are about to do, elites guard the way, and gods wait at the end of it.
+
+<p align="center">
+  <img src="./images/bnb-applicants.jpg" width="100%" alt="The five playable characters with one card each: Insubordination, Quick as Lightning, Horseshoe over the Door, Final Demand and Black Sky">
+</p>
+
+<table>
+  <tr>
+    <td width="38%" valign="top">
+      <img src="./images/bnb-act3-map.webp" width="100%" alt="The whole map of Act III, The Green Docket, with 57 rooms on winding forest paths">
+    </td>
+    <td valign="top">
+      <img src="./images/bnb-fight-hedge-witch.jpg" width="100%" alt="A first fight with the Hedge Witch, her cooking pot under her portrait and five cards in hand">
+      <img src="./images/bnb-fight-bureaucrat.jpg" width="100%" alt="A first fight with the Bureaucrat, today's and tomorrow's forms beside his portrait">
+      <p>Left: Act III as one run laid it out, 57 rooms from the top of the sheet to the boss at its foot.
+      Right: first fights with the Hedge Witch, who cooks cards into brews in her pot, and the Bureaucrat, who
+      plays to the boxes of the day's form.</p>
+    </td>
+  </tr>
+</table>
+
+The game is in closed alpha for Windows and Linux on [itch.io](https://moonvine-forge.itch.io/bnb-alpha). The
+page asks for a password; write to contact (at) moonvineforge.com to get it. More about the game, with its cards
+to try out, at [moonvineforge.com](https://moonvineforge.com).
+
+The game is split across four repositories:
 
 | Repository | Content |
 | --- | --- |
